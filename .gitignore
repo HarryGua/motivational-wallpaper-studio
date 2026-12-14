@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Virtual environments
+.venv/
+venv/
+.build-venv/
+
+# Build output
+build/
+dist/
+
+# Local test data
+.test-appdata/
+.test-appdata-exe/
+.coverage
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+settings.json
+
+# Logs
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary preview
+render-smoke.png
